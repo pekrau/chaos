@@ -9,7 +9,6 @@ import pathlib
 import tarfile
 
 from fasthtml.common import *
-import click
 import fasthtml
 import marko
 import mermaidx
@@ -94,11 +93,6 @@ def get_status():
             name="requests",
             href="https://requests.readthedocs.io/en/latest/",
             version=requests.__version__,
-        ),
-        dict(
-            name="click",
-            href="https://click.palletsprojects.com/en/stable/",
-            version=click.__version__,
         ),
         dict(
             name="minixml",

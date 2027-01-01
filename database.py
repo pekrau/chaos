@@ -19,7 +19,6 @@ import constants
 import errors
 import items
 import markdown
-from timer import Timer
 import utils
 
 app, rt = components.get_app_rt()
